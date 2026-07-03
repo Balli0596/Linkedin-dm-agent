@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-openai
+python-dotenv
+pandas
+openpyxl
+gspread
+google-auth
+langchain-openai
+openai

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+myenv/
+venv/
+.env/
+
+# Environment Variables
+.env
+
+# Playwright Browser Profile
+browser_data/
+
+# Output Files
+output/
+
+# CSV Files (optional)
+data/generated_dms.csv
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Logs
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# pytest
+.pytest_cache/
+
+# Build
+dist/
+build/
+*.egg-info/
